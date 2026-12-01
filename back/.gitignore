@@ -1,0 +1,15 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Dépendances
+node_modules/
+
+# Sorties de compilation
+dist/
+coverage/
+
+# Fichiers système et d'éditeur
+.DS_Store
+Thumbs.db

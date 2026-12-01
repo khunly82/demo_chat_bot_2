@@ -1,0 +1,41 @@
+info:
+  name: My first open ai request
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://api.openai.com/v1/chat/completions
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer API_KEY
+  body:
+    type: json
+    data: |-
+      {
+        "model": "gpt-4o-mini",
+        "messages": [
+          { 
+            "role": "user", 
+           "content": "Je m'appelle Khun" 
+          },
+          {
+              "role": "assistant",
+              "content": "Enchanté, Khun ! Comment puis-je vous aider aujourd'hui ?"
+          },
+          { 
+            "role": "user", 
+           "content": "Comment je m'appelle ?" 
+          }
+        ], "temperature": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
